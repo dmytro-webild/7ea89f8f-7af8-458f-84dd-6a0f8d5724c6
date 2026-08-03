@@ -17,17 +17,17 @@ export default function FeaturesSection(): React.JSX.Element {
             {
               title: "Atención personalizada",
               description: "Tratamientos diseñados exclusivamente para ti.",
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-cleaning-with-lemon_23-2148883424.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724262052-e67pbi5n.jpg",
             },
             {
               title: "Ambiente relajante",
               description: "Un espacio limpio, tranquilo y diseñado para tu paz.",
-              imageSrc: "http://img.b2bpic.net/free-photo/serene-spa-room_23-2151934180.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724275100-1out6lax.jpg",
             },
             {
               title: "Productos profesionales",
               description: "Solo utilizamos insumos de la más alta calidad.",
-              imageSrc: "http://img.b2bpic.net/free-photo/modern-beauty-products-different-recipients_23-2148761429.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724290804-6af36qjc.jpg",
             },
             {
               title: "Seguimiento continuo",

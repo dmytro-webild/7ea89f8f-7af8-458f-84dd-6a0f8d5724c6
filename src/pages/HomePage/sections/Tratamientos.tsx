@@ -15,8 +15,8 @@ export default function TratamientosSection(): React.JSX.Element {
           description="Experiencias de cuidado diseñadas para resaltar tu belleza natural."
           items={[
             {
-              title: "Facial Hidratante",
-              description: "Devuelve luminosidad e hidratación profunda.",
+              title: "Hidrofacial ",
+              description: "Tratamiento transformador para el cuidado de la piel que combina limpieza, exfoliación, extracción, hidratación y protección antioxidante en una sola sesión",
               imageSrc: "http://img.b2bpic.net/free-photo/young-woman-lying-cosmetologist-s-table-rejuvenation-procedure_343596-83.jpg",
             },
             {

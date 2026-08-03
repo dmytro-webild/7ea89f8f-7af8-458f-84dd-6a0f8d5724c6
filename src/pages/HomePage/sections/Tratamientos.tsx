@@ -40,7 +40,7 @@ export default function TratamientosSection(): React.JSX.Element {
               imageSrc: "http://img.b2bpic.net/free-photo/senior-female-getting-laser-ultrasound-face-treatment-medical-center_181624-53264.jpg",
             },
             {
-              title: "Drenaje Facial",
+              title: "Brows Lamination",
               description: "Desinflamación y contorno definido.",
               imageSrc: "http://img.b2bpic.net/free-photo/african-american-woman-applying-makeup-by-makeup-artist-beauty-saloon_627829-4574.jpg",
             },

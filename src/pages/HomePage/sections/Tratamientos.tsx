@@ -17,7 +17,7 @@ export default function TratamientosSection(): React.JSX.Element {
             {
               title: "Hidrofacial ",
               description: "Tratamiento transformador para el cuidado de la piel que combina limpieza, exfoliación, extracción, hidratación y protección antioxidante en una sola sesión",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-woman-lying-cosmetologist-s-table-rejuvenation-procedure_343596-83.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785729172130-4gfteplg.jpg",
             },
             {
               title: "Microneedling",
@@ -26,8 +26,8 @@ export default function TratamientosSection(): React.JSX.Element {
             },
             {
               title: "Eyelash Extension",
-              description: "Elimina impurezas y renueva tu piel.",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautician-doing-face-beauty-routine-female-client_23-2148875486.jpg",
+              description: "Mas volumen y definición en tu mirada ",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785729216131-wosw1lb8.jpg",
             },
             {
               title: "Peeling Químic",

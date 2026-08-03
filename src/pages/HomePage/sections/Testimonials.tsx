@@ -19,35 +19,30 @@ export default function TestimonialsSection(): React.JSX.Element {
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/woman-studio-front-view_23-2148846674.jpg",
             },
             {
               name: "Ana G.",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/beauty-skin-care-close-up-portrait-beautiful-woman-looking-mirror-touching-her-clear-g_1258-127194.jpg",
             },
             {
               name: "Sofía M.",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-woman-posing_23-2148941396.jpg",
             },
             {
               name: "Valeria R.",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-blond-woman-with-trendy-hairstyle_23-2149430870.jpg",
             },
             {
               name: "Elena D.",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-caucasian-woman-applying-mask-her-face-with-two-fingers-sign-white-background_1258-137040.jpg",
             },
           ]}
           textAnimation="fade"

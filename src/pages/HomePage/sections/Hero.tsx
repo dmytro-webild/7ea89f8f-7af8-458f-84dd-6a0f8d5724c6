@@ -17,9 +17,6 @@ const secondaryButton = {
 const items = [
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724223018-e5o4gaeh.jpg"
-  },
-  {
-    imageSrc: "http://img.b2bpic.net/free-photo/masseur-taking-care-her-client_23-2149273875.jpg"
   }
 ];
 
@@ -69,7 +66,7 @@ const HeroInline = () => {
           </div>
         </div>
 
-        <ScrollReveal variant="fade" delay={0.2} className="w-full md:w-1/2 grid grid-cols-2 gap-2 xl:gap-3 2xl:gap-4">
+        <ScrollReveal variant="fade" delay={0.2} className="w-full md:w-1/2">
           {items.map((item, index) => (
             <div key={index} className="h-80 md:h-[55vh] p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden">
               <ImageOrVideo imageSrc={item.imageSrc} videoSrc={item.videoSrc} />

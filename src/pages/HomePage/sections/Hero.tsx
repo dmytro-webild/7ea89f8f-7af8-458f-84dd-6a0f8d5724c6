@@ -16,7 +16,7 @@ const secondaryButton = {
 };
 const items = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724094345-vemf6f7z.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724223018-e5o4gaeh.jpg"
   },
   {
     imageSrc: "http://img.b2bpic.net/free-photo/masseur-taking-care-her-client_23-2149273875.jpg"

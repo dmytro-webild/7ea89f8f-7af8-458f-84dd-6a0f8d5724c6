@@ -32,7 +32,7 @@ export default function FeaturesSection(): React.JSX.Element {
             {
               title: "Seguimiento continuo",
               description: "Te acompañamos a mantener tus resultados a largo plazo.",
-              imageSrc: "http://img.b2bpic.net/free-photo/creative-portrait-young-adult_23-2149202889.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724382982-2i0214s1.jpg",
             },
           ]}
           textAnimation="slide-up"

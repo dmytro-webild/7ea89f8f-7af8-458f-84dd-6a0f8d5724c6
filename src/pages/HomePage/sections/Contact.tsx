@@ -13,7 +13,7 @@ export default function ContactSection(): React.JSX.Element {
           tag="Agenda tu experiencia"
           text="1️⃣ Agenda tu cita hoy y empieza tu camino al bienestar."
           primaryButton={{
-            text: "WhatsApp",
+            text: "Reserva ahora",
             href: "https://www.vagaro.com/cmybeauty",
           }}
           secondaryButton={{

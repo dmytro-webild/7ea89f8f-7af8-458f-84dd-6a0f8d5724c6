@@ -19,30 +19,35 @@ export default function TestimonialsSection(): React.JSX.Element {
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
+              imageSrc: undefined as unknown as string,
             },
             {
               name: "Ana G.",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
+              imageSrc: undefined as unknown as string,
             },
             {
               name: "Sofía M.",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
+              imageSrc: undefined as unknown as string,
             },
             {
               name: "Valeria R.",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
+              imageSrc: undefined as unknown as string,
             },
             {
               name: "Elena D.",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,
+              imageSrc: undefined as unknown as string,
             },
           ]}
           textAnimation="fade"

@@ -39,9 +39,7 @@ const HeroInline = () => {
       <div className="flex flex-col md:flex-row items-center gap-12 md:gap-20 w-content-width mx-auto">
         <div className="w-full md:w-1/2">
           <div className="flex flex-col items-center md:items-start gap-3">
-            <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
-              <p>{""}</p>
-            </div>
+
 
             <TextAnimation
               text={"Tu piel merece un cuidado tan único como tú."}

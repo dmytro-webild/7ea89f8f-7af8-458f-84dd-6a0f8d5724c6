@@ -15,7 +15,7 @@ export default function TestimonialsSection(): React.JSX.Element {
           description="Historias reales de transformación y cuidado."
           testimonials={[
             {
-              name: "Lucía P.",
+              name: "Camila Perez",
               role: "Cliente",
               company: "C_MY_BEAUTY",
               rating: 5,

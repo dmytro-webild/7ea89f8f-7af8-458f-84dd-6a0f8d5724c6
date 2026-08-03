@@ -32,22 +32,22 @@ export default function TratamientosSection(): React.JSX.Element {
             {
               title: "Diseño con Henna ",
               description: "",
-              imageSrc: "http://img.b2bpic.net/free-photo/person-getting-micro-needling-beauty-treatment_23-2149334263.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785730197429-vocd86xv.jpg",
             },
             {
               title: "",
               description: "Deep Cleansing Facial",
-              imageSrc: "http://img.b2bpic.net/free-photo/senior-female-getting-laser-ultrasound-face-treatment-medical-center_181624-53264.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785730219673-rtby30vf.png",
             },
             {
               title: "Brows Lamination",
-              description: "Desinflamación y contorno definido.",
-              imageSrc: "http://img.b2bpic.net/free-photo/african-american-woman-applying-makeup-by-makeup-artist-beauty-saloon_627829-4574.jpg",
+              description: "Wax incluido",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785730241452-xxb7y3vb.jpg",
             },
             {
-              title: "Consulta Inicial",
-              description: "Evaluación personalizada de tu piel.",
-              imageSrc: "http://img.b2bpic.net/free-photo/girl-receiving-facial-treatment-beauty-salon_23-2148194183.jpg",
+              title: "Mega Volumen",
+              description: "",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785730256221-porsrf6z.jpg",
             },
           ]}
           textAnimation="slide-up"

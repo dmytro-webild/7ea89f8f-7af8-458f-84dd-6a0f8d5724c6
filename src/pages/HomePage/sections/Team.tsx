@@ -19,7 +19,7 @@ export default function TeamSection(): React.JSX.Element {
               role: "Especialista en Estética",
               description: "Creo que los mejores resultados comienzan con una atención cercana, profesional y totalmente personalizada.",
               socialLinks: [],
-              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-pink-face-roller-gua-sha_23-2149357163.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724442451-k9yggv5p.jpg",
             },
           ]}
           textAnimation="slide-up"

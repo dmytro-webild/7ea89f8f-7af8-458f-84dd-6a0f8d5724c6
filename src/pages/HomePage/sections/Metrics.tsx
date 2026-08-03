@@ -19,7 +19,7 @@ export default function MetricsSection(): React.JSX.Element {
               title: "Clientas felices",
               features: [
                 "Clientas satisfechas",
-                "Atención humana",
+                "Atención humansuper",
                 "Resultados reales",
               ],
             },

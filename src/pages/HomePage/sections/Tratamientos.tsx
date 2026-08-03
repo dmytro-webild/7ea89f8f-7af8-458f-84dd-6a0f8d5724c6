@@ -25,7 +25,7 @@ export default function TratamientosSection(): React.JSX.Element {
               imageSrc: "http://img.b2bpic.net/free-photo/young-woman-having-cosmetic-treatment_23-2148825308.jpg",
             },
             {
-              title: "Limpieza Facial",
+              title: "Eyelash Extension",
               description: "Elimina impurezas y renueva tu piel.",
               imageSrc: "http://img.b2bpic.net/free-photo/beautician-doing-face-beauty-routine-female-client_23-2148875486.jpg",
             },

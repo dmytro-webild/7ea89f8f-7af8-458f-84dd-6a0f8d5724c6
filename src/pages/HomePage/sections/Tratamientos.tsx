@@ -30,13 +30,13 @@ export default function TratamientosSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785729216131-wosw1lb8.jpg",
             },
             {
-              title: "Peeling Químic",
-              description: "Renovación celular profunda.",
+              title: "Diseño con Henna ",
+              description: "",
               imageSrc: "http://img.b2bpic.net/free-photo/person-getting-micro-needling-beauty-treatment_23-2149334263.jpg",
             },
             {
-              title: "Tratamiento Anti-Edad",
-              description: "Cuidado especializado para líneas de expresión.",
+              title: "",
+              description: "Deep Cleansing Facial",
               imageSrc: "http://img.b2bpic.net/free-photo/senior-female-getting-laser-ultrasound-face-treatment-medical-center_181624-53264.jpg",
             },
             {

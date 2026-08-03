@@ -40,7 +40,7 @@ const HeroInline = () => {
         <div className="w-full md:w-1/2">
           <div className="flex flex-col items-center md:items-start gap-3">
             <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
-              <p>{"his was an awesome 1st time experience and will definitely not be my last time!!"}</p>
+              <p>{""}</p>
             </div>
 
             <TextAnimation

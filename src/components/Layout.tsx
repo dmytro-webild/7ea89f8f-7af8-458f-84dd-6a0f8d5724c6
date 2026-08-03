@@ -42,7 +42,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarDropdown
-      logo="C_MY_BEAUTY"
+      logo="This was the best facial I ever had! Camila is professional, knowledgeable and attentive to client needs. She was able to correct a problem in one visit that multiple other estheticians could not. I’m so impressed. I will definitely be going back to her!"
       ctaButton={{
         text: "Reservar cita",
         href: "#contact",
@@ -54,7 +54,7 @@ export default function Layout() {
       </main>
       <SectionErrorBoundary name="footer">
         <FooterSimpleCard
-      brand="C_MY_BEAUTY"
+      brand="This was the best facial I ever had! Camila is professional, knowledgeable and attentive to client needs. She was able to correct a problem in one visit that multiple other estheticians could not. I’m so impressed. I will definitely be going back to her!"
       columns={[
         {
           title: "Links",
@@ -83,7 +83,7 @@ export default function Layout() {
           ],
         },
       ]}
-      copyright="© 2024 C_MY_BEAUTY. Todos los derechos reservados."
+      copyright="© 2024 This was the best facial I ever had! Camila is professional, knowledgeable and attentive to client needs. She was able to correct a problem in one visit that multiple other estheticians could not. I’m so impressed. I will definitely be going back to her!. Todos los derechos reservados."
       links={[
         {
           label: "Privacidad",

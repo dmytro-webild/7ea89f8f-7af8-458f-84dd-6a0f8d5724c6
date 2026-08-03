@@ -18,7 +18,7 @@ export default function ContactSection(): React.JSX.Element {
           }}
           secondaryButton={{
             text: "Instagram",
-            href: "https://instagram.com/c_my_beauty",
+            href: "https://www.instagram.com/c_my_beauty_?igsh=MXZyNmdpYW04c2pueg==",
           }}
           textAnimation="slide-up"
         />

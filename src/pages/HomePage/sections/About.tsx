@@ -13,7 +13,7 @@ export default function AboutSection(): React.JSX.Element {
           tag="Diferenciación"
           title="Aquí no eres una cita más."
           description="Cada persona tiene necesidades diferentes. Por eso dedicamos el tiempo necesario para conocer tu piel, responder tus dudas y diseñar un tratamiento pensado especialmente para ti."
-          imageSrc="http://img.b2bpic.net/free-photo/portrait-beautiful-young-woman-with-folded-arms_23-2147876782.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724240827-9h4y3w4t.jpg"
           textAnimation="fade"
         />
         </SectionErrorBoundary>

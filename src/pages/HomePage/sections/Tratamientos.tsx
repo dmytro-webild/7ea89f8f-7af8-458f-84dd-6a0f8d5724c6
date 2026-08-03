@@ -30,7 +30,7 @@ export default function TratamientosSection(): React.JSX.Element {
               imageSrc: "http://img.b2bpic.net/free-photo/beautician-doing-face-beauty-routine-female-client_23-2148875486.jpg",
             },
             {
-              title: "Peeling Químico",
+              title: "Peeling Químic",
               description: "Renovación celular profunda.",
               imageSrc: "http://img.b2bpic.net/free-photo/person-getting-micro-needling-beauty-treatment_23-2149334263.jpg",
             },

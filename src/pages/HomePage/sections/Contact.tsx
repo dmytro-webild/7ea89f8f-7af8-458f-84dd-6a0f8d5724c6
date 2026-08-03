@@ -14,7 +14,7 @@ export default function ContactSection(): React.JSX.Element {
           text="1️⃣ Agenda tu cita hoy y empieza tu camino al bienestar."
           primaryButton={{
             text: "WhatsApp",
-            href: "https://wa.me/yournumber",
+            href: "https://www.vagaro.com/cmybeauty",
           }}
           secondaryButton={{
             text: "Instagram",

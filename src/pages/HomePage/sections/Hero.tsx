@@ -16,7 +16,7 @@ const secondaryButton = {
 };
 const items = [
   {
-    imageSrc: "http://img.b2bpic.net/free-photo/blonde-girl-posing-bathroom-with-bath-robe_23-2148147517.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3H9qby8SalGK2F1HraxFX3CLIXR/uploaded-1785724223018-e5o4gaeh.jpg"
   },
   {
     imageSrc: "http://img.b2bpic.net/free-photo/masseur-taking-care-her-client_23-2149273875.jpg"

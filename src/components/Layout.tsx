@@ -83,7 +83,7 @@ export default function Layout() {
           ],
         },
       ]}
-      copyright="© 2024 . Todos los derechos reservados."
+      copyright="© 2026 . Todos los derechos reservados."
       links={[
         {
           label: "Privacidad",

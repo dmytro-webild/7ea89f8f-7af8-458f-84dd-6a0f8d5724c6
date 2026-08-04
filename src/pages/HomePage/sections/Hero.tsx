@@ -41,13 +41,9 @@ const HeroInline = () => {
           <div className="flex flex-col items-center md:items-start gap-3">
 
 
-            <TextAnimation
-              text={"Tu piel merece un cuidado tan único como tú."}
-              variant={"slide-up"}
-              gradientText={false}
-              tag="h1"
-              className="text-7xl 2xl:text-8xl leading-[1.15] font-semibold text-center md:text-left text-balance"
-            />
+            <h1 className="text-7xl 2xl:text-8xl leading-[1.15] font-semibold text-center md:text-left text-balance">
+              <span className="font-serif italic text-primary-cta">Tu</span> piel merece un cuidado tan único como tú.
+            </h1>
 
             <TextAnimation
               text={"Más que tratamientos estéticos, te ofrecemos una experiencia personalizada donde cada detalle está pensado para que te sientas cómoda, escuchada y segura."}

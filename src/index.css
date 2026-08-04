@@ -1,19 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap');
 @import "tailwindcss";
 @import "./styles/masks.css";
 @import "./styles/animations.css";
 
 :root {
   /* @colorThemes/lightTheme/grayNavyBlue */
-  --background: #f5f4ef;
-  --card: #dad6cd;
-  --foreground: #2a2928;
-  --primary-cta: #2a2928;
-  --primary-cta-text: #f5f4ef;
-  --secondary-cta: #ecebea;
-  --secondary-cta-text: #2a2928;
-  --accent: #ffffff;
-  --background-accent: #c6b180;
+  --background: #F5E6C8;
+  --card: #EDD9A3;
+  --foreground: #FFFFFF;
+  --primary-cta: #D4AF37;
+  --primary-cta-text: #FFFFFF;
+  --secondary-cta: #F7D774;
+  --secondary-cta-text: #FFFFFF;
+  --accent: #F7D774;
+  --background-accent: #D4AF37;
 
   /* @layout/border-radius/rounded */
   --radius: 1.5rem;
@@ -89,6 +89,7 @@
 
   /* Fonts */
   --font-sans: 'Open Sans', sans-serif;
+  --font-serif: 'Playfair Display', serif;
   --font-tight: "Inter Tight", sans-serif;
   --font-mono: monospace;
 

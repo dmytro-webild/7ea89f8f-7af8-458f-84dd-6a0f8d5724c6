@@ -35,14 +35,14 @@ type HeroSplitMediaGridProps = {
 
 const HeroInline = () => {
   return (
-    <section aria-label="Hero section" className="relative flex items-center h-fit md:h-svh pt-25 pb-20 md:py-0 bg-accent">
+    <section aria-label="Hero section" className="relative flex items-center h-fit md:h-svh pt-25 pb-20 md:py-0 bg-[#FAFAFA]">
       <div className="flex flex-col md:flex-row items-center gap-12 md:gap-20 w-content-width mx-auto">
         <div className="w-full md:w-1/2">
           <div className="flex flex-col items-center md:items-start gap-3">
 
 
-            <h1 className="text-7xl 2xl:text-8xl leading-[1.15] font-semibold text-center md:text-left text-balance">
-              <span className="font-serif italic text-primary-cta">Tu</span> piel merece un cuidado tan único como tú.
+            <h1 className="text-7xl 2xl:text-8xl leading-[1.15] font-serif text-foreground text-center md:text-left text-balance">
+              <span className="italic text-primary-cta">Tu</span> piel merece un cuidado tan único como tú.
             </h1>
 
             <TextAnimation

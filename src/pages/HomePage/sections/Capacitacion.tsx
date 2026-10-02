@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sparkles, Check, Clock, BookOpen, Layers, Package, Sliders, MessageCircle, ArrowRight, Video } from 'lucide-react';
+import { Sparkles, Check, BookOpen, Layers, Package, Sliders, MessageCircle, ArrowRight, Video } from 'lucide-react';
 import ScrollReveal from '@/components/ui/ScrollReveal';
 import SectionErrorBoundary from '@/components/ui/SectionErrorBoundary';
 
@@ -43,12 +43,12 @@ export default function CapacitacionSection(): React.JSX.Element {
   return (
     <div id="capacitacion" data-webild-section="capacitacion" data-section="capacitacion">
       <SectionErrorBoundary name="capacitacion">
-        <section className="py-20 md:py-28 bg-background relative overflow-hidden">
+        <section className="bg-background relative overflow-hidden">
           <div className="w-content-width mx-auto relative z-10 space-y-16 md:space-y-24">
             
             {/* Header & Main Intro */}
             <ScrollReveal variant="slide-up">
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+              <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
                 <div className="lg:col-span-7 space-y-6">
                   <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EDE6DA] text-[#3D3226] text-xs font-semibold tracking-widest uppercase border border-[#C9A961]/30">
                     <Sparkles className="w-3.5 h-3.5 text-[#C9A961]" />
@@ -61,7 +61,7 @@ export default function CapacitacionSection(): React.JSX.Element {
 
                   <div className="w-20 h-0.5 bg-[#C9A961]" />
 
-                  <p className="text-lg md:text-xl text-accent leading-relaxed max-w-2xl font-light">
+                  <p className="text-lg md:text-xl text-accent leading-relaxed max-w-content-width font-light">
                     Lleva tus conocimientos al siguiente nivel e incorpora tratamientos faciales a tu negocio con seguridad, estructura y estrategia.
                   </p>
 
@@ -80,9 +80,9 @@ export default function CapacitacionSection(): React.JSX.Element {
                 </div>
 
                 <div className="lg:col-span-5 relative">
-                  <div className="relative mx-auto max-w-md lg:max-w-none">
-                    <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-[#C9A961]/20 to-[#EDE6DA] blur-xl" />
-                    <div className="relative rounded-2xl overflow-hidden border border-[#EDE6DA] shadow-xl bg-card aspect-[4/5]">
+                  <div className="relative mx-auto max-w-content-width lg:max-w-none">
+                    <div className="absolute -inset-2 rounded-theme bg-gradient-to-tr from-[#C9A961]/20 to-[#EDE6DA] blur-xl" />
+                    <div className="relative rounded-theme overflow-hidden border border-[#EDE6DA] shadow-xl bg-card aspect-[4/5]">
                       <img
                         src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80"
                         alt="Capacitación privada de belleza y skincare"
@@ -103,7 +103,7 @@ export default function CapacitacionSection(): React.JSX.Element {
             {/* Section: ¿Qué aprenderás? */}
             <ScrollReveal variant="slide-up">
               <div className="space-y-10">
-                <div className="text-center max-w-2xl mx-auto space-y-3">
+                <div className="text-center max-w-content-width mx-auto space-y-3">
                   <p className="text-xs font-semibold tracking-widest uppercase text-[#B8935F]">Plan de estudios</p>
                   <h3 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground">¿Qué aprenderás?</h3>
                   <div className="w-12 h-0.5 bg-[#C9A961] mx-auto" />
@@ -115,7 +115,7 @@ export default function CapacitacionSection(): React.JSX.Element {
                     return (
                       <div
                         key={index}
-                        className="p-6 sm:p-8 rounded-2xl bg-[#EDE6DA]/40 border border-[#EDE6DA] hover:border-[#C9A961]/50 transition-all duration-300 flex flex-col justify-between space-y-4 group"
+                        className="p-6 sm:p-8 rounded-theme bg-[#EDE6DA]/40 border border-[#EDE6DA] hover:border-[#C9A961]/50 transition-all duration-300 flex flex-col justify-between space-y-4 group"
                       >
                         <div className="space-y-4">
                           <div className="w-12 h-12 rounded-xl bg-[#FAF8F5] border border-[#C9A961]/30 flex items-center justify-center text-[#B8935F] group-hover:bg-[#C9A961] group-hover:text-[#FAF8F5] transition-colors">
@@ -140,7 +140,7 @@ export default function CapacitacionSection(): React.JSX.Element {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
                 
                 {/* ¿Qué incluye? */}
-                <div className="lg:col-span-7 p-8 sm:p-10 rounded-3xl bg-[#EDE6DA] border border-[#C9A961]/20 flex flex-col justify-between space-y-6">
+                <div className="lg:col-span-7 p-8 rounded-theme bg-[#EDE6DA] border border-[#C9A961]/20 flex flex-col justify-between space-y-6">
                   <div className="space-y-6">
                     <div>
                       <span className="text-xs font-semibold tracking-widest uppercase text-[#B8935F]">Beneficios exclusivos</span>
@@ -166,7 +166,7 @@ export default function CapacitacionSection(): React.JSX.Element {
                 </div>
 
                 {/* Frase de Valor */}
-                <div className="lg:col-span-5 p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-[#FAF8F5] to-[#EDE6DA]/60 border border-[#EDE6DA] flex flex-col justify-between space-y-8 relative overflow-hidden">
+                <div className="lg:col-span-5 p-8 rounded-theme bg-gradient-to-br from-[#FAF8F5] to-[#EDE6DA]/60 border border-[#EDE6DA] flex flex-col justify-between space-y-8 relative overflow-hidden">
                   <div className="relative z-10 space-y-6">
                     <Sparkles className="w-8 h-8 text-[#C9A961]" />
                     <p className="text-lg sm:text-xl font-serif italic text-foreground leading-relaxed">
